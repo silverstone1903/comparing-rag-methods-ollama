@@ -1,0 +1,32 @@
+[client]
+toolbarMode = "viewer"  # hides "Deploy", keeps the light/dark setting
+
+[theme]
+baseRadius = "0.5rem"
+buttonRadius = "0.5rem"
+showWidgetBorder = true
+paddingTop = "2.5rem"
+paddingBottom = "4rem"
+headingFontSizes = ["2rem", "1.5rem", "1.25rem", "1.1rem", "1rem", "0.9rem"]
+
+[theme.light]
+primaryColor = "#1b64be"
+linkColor = "#1b64be"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f5f7fa"
+textColor = "#1a1d21"
+borderColor = "#dde2e8"
+dataframeHeaderBackgroundColor = "#f5f7fa"
+chartCategoricalColors = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
+chartSequentialColors = ["#eef5fe", "#cce3fd", "#b6d5f8", "#9dc8f7", "#84b9f3", "#6aabf1", "#519ced", "#338ced", "#257de0", "#1b64be"]
+
+[theme.dark]
+primaryColor = "#2f7ae0"  # readable both as text on the page and under white button text
+linkColor = "#6aabf1"
+backgroundColor = "#14161a"
+secondaryBackgroundColor = "#1e2228"
+textColor = "#eceff3"
+borderColor = "#343a43"
+dataframeHeaderBackgroundColor = "#1e2228"
+chartCategoricalColors = ["#338ced", "#e76624", "#00a888", "#d28e05", "#e24d8b", "#0aac23", "#9887ef", "#eb6263"]
+chartSequentialColors = ["#16263b", "#12315a", "#0f3d7a", "#0f4a96", "#1757ac", "#1b64be", "#2370cd", "#257de0", "#338ced", "#519ced"]

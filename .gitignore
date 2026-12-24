@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Sanal ortam
+.venv/
+venv/
+
+# İndeksler (Chroma + parçalar)
+.chroma*/
+
+# Belgeler, indirilen veri seti ve test sonuçları
+uploads/*
+!uploads/.gitkeep
+eval/data/*
+!eval/data/.gitkeep
+eval/results/*
+!eval/results/.gitkeep
+
+# Yerel ayarlar
+.env
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.claude/
+
+# Excel'in açık dosya kilidi, işletim sistemi dosyaları
+~$*
+.DS_Store
+Thumbs.db
+Desktop.ini

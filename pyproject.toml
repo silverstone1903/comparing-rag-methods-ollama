@@ -1,0 +1,33 @@
+[project]
+name = "ollama-rag"
+version = "0.1.0"
+description = "Comparing retrieval methods for RAG with Ollama"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "chromadb>=1.5",
+    "ollama>=0.6",
+    "pandas>=2.3",
+    "pyarrow",
+    "pymupdf>=1.26",
+    "pypdf>=6",
+    "python-docx>=1.2",
+    "rank-bm25>=0.2.2",
+    "requests>=2.32",
+    "sentence-transformers>=5",
+    "streamlit>=1.57",
+    "torch>=2.9",
+]
+
+[dependency-groups]
+dev = ["ipykernel"]
+
+[tool.uv]
+environments = ["sys_platform == 'win32'"]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
